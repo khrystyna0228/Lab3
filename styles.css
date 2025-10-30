@@ -1,0 +1,48 @@
+body {
+    background-color: #ffffff;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+a {
+    color: darkred;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: green;
+}
+
+table {
+    width: 50%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    border: 2px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: #a0c4ff;
+}
+
+td:first-child {
+    background-color: #ffe5ec;
+    color: #800000;
+}
+
+td:last-child {
+    background-color: #e0ffe0;
+    color: #004d00;
+}
